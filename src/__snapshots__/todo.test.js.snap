@@ -1,0 +1,14 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`summarizeTasks возвращает счётчики и названия в исходном порядке 1`] = `
+{
+  "active": 2,
+  "done": 1,
+  "titles": [
+    "Чай",
+    "Хлеб",
+    "Молоко",
+  ],
+  "total": 3,
+}
+`;
